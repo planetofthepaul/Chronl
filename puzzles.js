@@ -1965,6 +1965,52 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Whole_Foods_Market" }
   ]
 },
+
+   "2026-11-29": {
+  title: "Loans Edition",
+  events: [
+    { emoji: "⚖️", year: -1750, event: "Hammurabi's laws set rules for loans and interest",
+      wiki: "https://en.wikipedia.org/wiki/Code_of_Hammurabi" },
+
+    { emoji: "🏦", year: 1472, event: "Siena opens a bank to lend money to the poor",
+      wiki: "https://en.wikipedia.org/wiki/Banca_Monte_dei_Paschi_di_Siena" },
+
+    { emoji: "🏠", year: 1934, event: "America invents the thirty-year home mortgage",
+      wiki: "https://en.wikipedia.org/wiki/Federal_Housing_Administration" },
+
+    { emoji: "🎖️", year: 1944, event: "The GI Bill gives veterans cheap home loans",
+      wiki: "https://en.wikipedia.org/wiki/G.I._Bill" },
+
+    { emoji: "🎓", year: 1965, event: "Congress creates the federal student loan",
+      wiki: "https://en.wikipedia.org/wiki/Higher_Education_Act_of_1965" },
+
+    { emoji: "🤝", year: 1976, event: "Muhammad Yunus starts lending tiny sums in Bangladesh",
+      wiki: "https://en.wikipedia.org/wiki/Grameen_Bank" }
+  ]
+},
+
+   "2026-11-30": {
+  title: "Butter Edition",
+  events: [
+    { emoji: "🧪", year: 1869, event: "Margarine is invented in France as a cheap butter",
+      wiki: "https://en.wikipedia.org/wiki/Hippolyte_M%C3%A8ge-Mouri%C3%A8s" },
+
+    { emoji: "🐄", year: 1911, event: "A butter cow is sculpted at the Iowa State Fair",
+      wiki: "https://en.wikipedia.org/wiki/Butter_sculpture" },
+
+    { emoji: "🎟️", year: 1943, event: "Butter is rationed in America during the war",
+      wiki: "https://en.wikipedia.org/wiki/Rationing_in_the_United_States" },
+
+    { emoji: "🧈", year: 1967, event: "Wisconsin becomes the last state to allow yellow margarine",
+      wiki: "https://en.wikipedia.org/wiki/Margarine" },
+
+    { emoji: "😮", year: 1981, event: "I Can't Believe It's Not Butter goes on sale",
+      wiki: "https://en.wikipedia.org/wiki/I_Can%27t_Believe_It%27s_Not_Butter" },
+
+    { emoji: "🚫", year: 2015, event: "America bans the trans fats used in margarine",
+      wiki: "https://en.wikipedia.org/wiki/Trans_fat" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
