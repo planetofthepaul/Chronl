@@ -2011,6 +2011,29 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Trans_fat" }
   ]
 },
+
+   "2026-12-01": {
+  title: "Jeff Bezos Edition",
+  events: [
+    { emoji: "📚", year: 1994, event: "Jeff Bezos starts Amazon as an online bookstore",
+      wiki: "https://en.wikipedia.org/wiki/Amazon_(company)" },
+
+    { emoji: "🚀", year: 2000, event: "Bezos founds the rocket company Blue Origin",
+      wiki: "https://en.wikipedia.org/wiki/Blue_Origin" },
+
+    { emoji: "🔖", year: 2007, event: "Amazon puts the Kindle e-reader on sale",
+      wiki: "https://en.wikipedia.org/wiki/Amazon_Kindle" },
+
+    { emoji: "📰", year: 2013, event: "Bezos buys the Washington Post newspaper",
+      wiki: "https://en.wikipedia.org/wiki/The_Washington_Post" },
+
+    { emoji: "🧑‍🚀", year: 2021, event: "Bezos rides his own rocket to the edge of space",
+      wiki: "https://en.wikipedia.org/wiki/Blue_Origin_NS-16" },
+
+    { emoji: "💍", year: 2025, event: "Bezos marries Lauren Sanchez in Venice",
+      wiki: "https://en.wikipedia.org/wiki/Jeff_Bezos" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
