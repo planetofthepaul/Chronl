@@ -2034,6 +2034,29 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Jeff_Bezos" }
   ]
 },
+
+   "2026-12-02": {
+  title: "Mobsters Edition",
+  events: [
+    { emoji: "💐", year: 1929, event: "Seven men are shot dead in the St Valentine's Day Massacre",
+      wiki: "https://en.wikipedia.org/wiki/Saint_Valentine%27s_Day_Massacre" },
+
+    { emoji: "🎰", year: 1946, event: "Bugsy Siegel opens the Flamingo casino in Las Vegas",
+      wiki: "https://en.wikipedia.org/wiki/Flamingo_Las_Vegas" },
+
+    { emoji: "🎤", year: 1963, event: "Joe Valachi tells Congress how the Mafia works",
+      wiki: "https://en.wikipedia.org/wiki/Joe_Valachi" },
+
+    { emoji: "🎬", year: 1972, event: "The Godfather reaches cinemas",
+      wiki: "https://en.wikipedia.org/wiki/The_Godfather" },
+
+    { emoji: "⛓️", year: 1992, event: "John Gotti is convicted of murder and racketeering",
+      wiki: "https://en.wikipedia.org/wiki/John_Gotti" },
+
+    { emoji: "🔍", year: 2011, event: "Whitey Bulger is caught after 16 years on the run",
+      wiki: "https://en.wikipedia.org/wiki/Whitey_Bulger" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
