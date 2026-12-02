@@ -2057,6 +2057,29 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Whitey_Bulger" }
   ]
 },
+
+"2026-12-03": {
+  title: "Grand Theft Auto Edition",
+  events: [
+    { emoji: "🕹️", year: 1997, event: "Grand Theft Auto arrives as a top-down game about car theft",
+      wiki: "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)" },
+
+    { emoji: "🌴", year: 2002, event: "Vice City sends players to a neon version of 1980s Miami",
+      wiki: "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City" },
+
+    { emoji: "☕", year: 2005, event: "A hidden sex scene in San Andreas forces an adults-only rating",
+      wiki: "https://en.wikipedia.org/wiki/Hot_Coffee_mod" },
+
+    { emoji: "🗽", year: 2008, event: "Niko Bellic arrives in Liberty City from eastern Europe",
+      wiki: "https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV" },
+
+    { emoji: "💰", year: 2013, event: "A heist game set in Los Santos takes a billion in three days",
+      wiki: "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V" },
+
+    { emoji: "📺", year: 2023, event: "The GTA VI trailer draws 90 million views in a day",
+      wiki: "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
