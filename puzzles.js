@@ -2080,6 +2080,33 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI" }
   ]
 },
+
+"2026-12-04": {
+  title: "Sports Cars Edition",
+  events: [
+    { emoji: "🚗", year: 1953, event: "The Chevrolet Corvette goes on sale in America",
+      wiki: "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1)" },
+
+    { emoji: "🐆", year: 1961, event: "The Jaguar E-Type is unveiled at the Geneva show",
+      wiki: "https://en.wikipedia.org/wiki/Jaguar_E-Type" },
+
+    { emoji: "🐂", year: 1974, event: "The Lamborghini Countach reaches the showrooms",
+      wiki: "https://en.wikipedia.org/wiki/Lamborghini_Countach" },
+
+    { emoji: "🔴", year: 1984, event: "Ferrari launches the Testarossa with a flat-twelve engine",
+      wiki: "https://en.wikipedia.org/wiki/Ferrari_Testarossa" },
+
+    { emoji: "🏎️", year: 1992, event: "The McLaren F1 is unveiled with a gold-lined engine bay",
+      wiki: "https://en.wikipedia.org/wiki/McLaren_F1" },
+
+    { emoji: "⚡", year: 2005, event: "The Bugatti Veyron tops 250 miles per hour",
+      wiki: "https://en.wikipedia.org/wiki/Bugatti_Veyron" }
+  ]
+},
+
+
+
+   
 /* ============================================================
    TEMPLATE
 
