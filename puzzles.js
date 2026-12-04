@@ -2104,7 +2104,28 @@ const CHRONL_PUZZLES = {
   ]
 },
 
+"2026-12-05": {
+  title: "Wood Edition",
+  events: [
+    { emoji: "🛕", year: 752, event: "A giant wooden temple is finished at Nara in Japan",
+      wiki: "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji" },
 
+    { emoji: "🎻", year: 1716, event: "Stradivari carves the violin known as the Messiah",
+      wiki: "https://en.wikipedia.org/wiki/Messiah_Stradivarius" },
+
+    { emoji: "✈️", year: 1947, event: "Howard Hughes flies his wooden plane once and never again",
+      wiki: "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules" },
+
+    { emoji: "🧱", year: 1958, event: "Lego patents the plastic brick that replaces its wooden toys",
+      wiki: "https://en.wikipedia.org/wiki/Lego" },
+
+    { emoji: "📚", year: 1979, event: "IKEA launches the Billy bookcase",
+      wiki: "https://en.wikipedia.org/wiki/Billy_(bookcase)" },
+
+    { emoji: "🏢", year: 2019, event: "Norway builds the world's tallest wooden tower",
+      wiki: "https://en.wikipedia.org/wiki/Mj%C3%B8st%C3%A5rnet" }
+  ]
+},
 
    
 /* ============================================================
