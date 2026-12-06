@@ -2127,6 +2127,28 @@ const CHRONL_PUZZLES = {
   ]
 },
 
+   "2026-12-07": {
+  title: "Colombia Edition",
+  events: [
+    { emoji: "🏔️", year: 1538, event: "Bogota is founded by Spanish settlers in the Andes",
+      wiki: "https://en.wikipedia.org/wiki/Bogot%C3%A1" },
+
+    { emoji: "⚔️", year: 1819, event: "Bolivar wins at Boyaca and frees Colombia from Spain",
+      wiki: "https://en.wikipedia.org/wiki/Battle_of_Boyac%C3%A1" },
+
+    { emoji: "✂️", year: 1903, event: "Panama breaks away from Colombia with American help",
+      wiki: "https://en.wikipedia.org/wiki/Separation_of_Panama_from_Colombia" },
+
+    { emoji: "📖", year: 1967, event: "Gabriel Garcia Marquez publishes One Hundred Years of Solitude",
+      wiki: "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude" },
+
+    { emoji: "🚔", year: 1993, event: "Pablo Escobar is shot dead on a rooftop in Medellin",
+      wiki: "https://en.wikipedia.org/wiki/Pablo_Escobar" },
+
+    { emoji: "🕊️", year: 2016, event: "Colombia signs a peace deal with the FARC rebels",
+      wiki: "https://en.wikipedia.org/wiki/Colombian_peace_process" }
+  ]
+},
    
 /* ============================================================
    TEMPLATE
