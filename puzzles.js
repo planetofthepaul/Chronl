@@ -2150,6 +2150,52 @@ const CHRONL_PUZZLES = {
   ]
 },
    
+   "2026-12-08": {
+  title: "Poodles Edition",
+  events: [
+    { emoji: "🏅", year: 1874, event: "Britain's Kennel Club recognises the poodle as a breed",
+      wiki: "https://en.wikipedia.org/wiki/Poodle" },
+
+    { emoji: "🏆", year: 1935, event: "A poodle wins Best in Show at Westminster for the first time",
+      wiki: "https://en.wikipedia.org/wiki/Westminster_Kennel_Club_Dog_Show" },
+
+    { emoji: "👗", year: 1947, event: "The poodle skirt is invented in California",
+      wiki: "https://en.wikipedia.org/wiki/Poodle_skirt" },
+
+    { emoji: "📈", year: 1960, event: "The poodle becomes America's most registered breed",
+      wiki: "https://en.wikipedia.org/wiki/American_Kennel_Club" },
+
+    { emoji: "🐕", year: 1989, event: "The first labradoodle is bred in Australia",
+      wiki: "https://en.wikipedia.org/wiki/Labradoodle" },
+
+    { emoji: "🎀", year: 2024, event: "Sage the miniature poodle wins at Westminster",
+      wiki: "https://en.wikipedia.org/wiki/List_of_Best_in_Show_winners_of_the_Westminster_Kennel_Club_Dog_Show" }
+  ]
+},
+
+   "2026-12-09": {
+  title: "Noodles Edition",
+  events: [
+    { emoji: "📜", year: 1154, event: "Sicily records the first dried pasta made in Europe",
+      wiki: "https://en.wikipedia.org/wiki/Pasta" },
+
+    { emoji: "🍝", year: 1789, event: "Thomas Jefferson brings a pasta machine home to America",
+      wiki: "https://en.wikipedia.org/wiki/Thomas_Jefferson" },
+
+    { emoji: "🧀", year: 1937, event: "Kraft starts selling boxed macaroni and cheese",
+      wiki: "https://en.wikipedia.org/wiki/Kraft_Dinner" },
+
+    { emoji: "🍜", year: 1958, event: "Momofuku Ando invents instant ramen in Japan",
+      wiki: "https://en.wikipedia.org/wiki/Momofuku_Ando" },
+
+    { emoji: "🫒", year: 1982, event: "The first Olive Garden opens in Florida",
+      wiki: "https://en.wikipedia.org/wiki/Olive_Garden" },
+
+    { emoji: "🍔", year: 2013, event: "The ramen burger appears in New York",
+      wiki: "https://en.wikipedia.org/wiki/Ramen_burger" }
+  ]
+},
+   
 /* ============================================================
    TEMPLATE
 
