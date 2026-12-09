@@ -2195,7 +2195,50 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Ramen_burger" }
   ]
 },
-   
+   "2026-12-10": {
+  title: "German Cars Edition",
+  events: [
+    { emoji: "🔧", year: 1886, event: "Carl Benz patents the first petrol-driven car",
+      wiki: "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen" },
+
+    { emoji: "🐞", year: 1938, event: "The Volkswagen Beetle is unveiled as the people's car",
+      wiki: "https://en.wikipedia.org/wiki/Volkswagen_Beetle" },
+
+    { emoji: "🚪", year: 1954, event: "Mercedes gives the 300SL gullwing doors",
+      wiki: "https://en.wikipedia.org/wiki/Mercedes-Benz_300SL" },
+
+    { emoji: "🏁", year: 1963, event: "Porsche shows the 911 at the Frankfurt motor show",
+      wiki: "https://en.wikipedia.org/wiki/Porsche_911" },
+
+    { emoji: "🚙", year: 1975, event: "BMW launches the first 3 Series",
+      wiki: "https://en.wikipedia.org/wiki/BMW_3_Series" },
+
+    { emoji: "💨", year: 2015, event: "Volkswagen is caught cheating diesel emission tests",
+      wiki: "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal" }
+  ]
+},
+   "2026-12-11": {
+  title: "Painters Edition",
+  events: [
+    { emoji: "🍞", year: 1495, event: "Leonardo begins painting The Last Supper in Milan",
+      wiki: "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)" },
+
+    { emoji: "🌃", year: 1642, event: "Rembrandt finishes The Night Watch in Amsterdam",
+      wiki: "https://en.wikipedia.org/wiki/The_Night_Watch" },
+
+    { emoji: "💎", year: 1665, event: "Vermeer paints Girl with a Pearl Earring",
+      wiki: "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring" },
+
+    { emoji: "👂", year: 1888, event: "Van Gogh cuts off part of his own ear",
+      wiki: "https://en.wikipedia.org/wiki/Vincent_van_Gogh" },
+
+    { emoji: "⏰", year: 1931, event: "Dali paints the melting clocks of The Persistence of Memory",
+      wiki: "https://en.wikipedia.org/wiki/The_Persistence_of_Memory" },
+
+    { emoji: "🎨", year: 1947, event: "Jackson Pollock starts dripping paint onto canvas",
+      wiki: "https://en.wikipedia.org/wiki/Jackson_Pollock" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
