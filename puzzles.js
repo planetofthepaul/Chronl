@@ -2239,6 +2239,76 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Jackson_Pollock" }
   ]
 },
+
+   "2026-12-12": {
+  title: "Heating Edition",
+  events: [
+    { emoji: "🛁", year: 216, event: "Rome's huge public baths are heated from below",
+      wiki: "https://en.wikipedia.org/wiki/Baths_of_Caracalla" },
+
+    { emoji: "🪵", year: 1744, event: "Benjamin Franklin invents a better iron stove",
+      wiki: "https://en.wikipedia.org/wiki/Franklin_stove" },
+
+    { emoji: "♨️", year: 1855, event: "The radiator is invented in Russia",
+      wiki: "https://en.wikipedia.org/wiki/Radiator" },
+
+    { emoji: "🌡️", year: 1906, event: "Honeywell starts selling thermostats for home furnaces",
+      wiki: "https://en.wikipedia.org/wiki/Honeywell" },
+
+    { emoji: "🛢️", year: 1973, event: "An oil embargo has Americans turning the heat down",
+      wiki: "https://en.wikipedia.org/wiki/1973_oil_crisis" },
+
+    { emoji: "📱", year: 2011, event: "The Nest thermostat learns when to warm the house",
+      wiki: "https://en.wikipedia.org/wiki/Nest_Labs" }
+  ]
+},
+
+   "2026-12-13": {
+  title: "Childcare Edition",
+  events: [
+    { emoji: "🏭", year: 1816, event: "Robert Owen opens a school for mill workers' children",
+      wiki: "https://en.wikipedia.org/wiki/New_Lanark" },
+
+    { emoji: "🧒", year: 1837, event: "Friedrich Froebel opens the first kindergarten",
+      wiki: "https://en.wikipedia.org/wiki/Friedrich_Fr%C3%B6bel" },
+
+    { emoji: "📘", year: 1946, event: "Dr Spock publishes his guide to raising babies",
+      wiki: "https://en.wikipedia.org/wiki/Baby_and_Child_Care" },
+
+    { emoji: "🚌", year: 1965, event: "America starts Head Start for poor preschoolers",
+      wiki: "https://en.wikipedia.org/wiki/Head_Start_(program)" },
+
+    { emoji: "👗", year: 1993, event: "Robin Williams plays a nanny in Mrs Doubtfire",
+      wiki: "https://en.wikipedia.org/wiki/Mrs._Doubtfire" },
+
+    { emoji: "📺", year: 2004, event: "Supernanny starts fixing families on television",
+      wiki: "https://en.wikipedia.org/wiki/Supernanny" }
+  ]
+},
+
+   "2026-12-14": {
+  title: "Websites Edition",
+  events: [
+    { emoji: "🔬", year: 1991, event: "The first web page goes online at a lab in Switzerland",
+      wiki: "https://en.wikipedia.org/wiki/World_Wide_Web" },
+
+    { emoji: "📒", year: 1994, event: "Yahoo starts as a hand-made list of websites",
+      wiki: "https://en.wikipedia.org/wiki/Yahoo" },
+
+    { emoji: "🔎", year: 1998, event: "Google is founded in a California garage",
+      wiki: "https://en.wikipedia.org/wiki/Google" },
+
+    { emoji: "📚", year: 2001, event: "Wikipedia opens as an encyclopedia anyone can edit",
+      wiki: "https://en.wikipedia.org/wiki/Wikipedia" },
+
+    { emoji: "🍿", year: 2007, event: "Netflix starts streaming films over the internet",
+      wiki: "https://en.wikipedia.org/wiki/Netflix" },
+
+    { emoji: "🍪", year: 2018, event: "A European privacy law brings cookie pop-ups everywhere",
+      wiki: "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation" }
+  ]
+},
+   
 /* ============================================================
    TEMPLATE
 
