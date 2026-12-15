@@ -2308,7 +2308,52 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation" }
   ]
 },
-   
+
+   "2026-12-15": {
+  title: "Soviet Union Edition",
+  events: [
+    { emoji: "🚩", year: 1922, event: "The Soviet Union is formally created",
+      wiki: "https://en.wikipedia.org/wiki/Soviet_Union" },
+
+    { emoji: "📋", year: 1937, event: "Stalin's purges sweep through the Soviet leadership",
+      wiki: "https://en.wikipedia.org/wiki/Great_Purge" },
+
+    { emoji: "⚰️", year: 1953, event: "Stalin dies after nearly thirty years in power",
+      wiki: "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Joseph_Stalin" },
+
+    { emoji: "🏔️", year: 1979, event: "Soviet troops invade Afghanistan",
+      wiki: "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War" },
+
+    { emoji: "☢️", year: 1986, event: "A reactor explodes at Chernobyl",
+      wiki: "https://en.wikipedia.org/wiki/Chernobyl_disaster" },
+
+    { emoji: "🧩", year: 1991, event: "The Soviet Union breaks apart into fifteen countries",
+      wiki: "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union" }
+  ]
+},
+
+   "2026-12-16": {
+  title: "Rice Edition",
+  events: [
+    { emoji: "🔬", year: 1897, event: "Polished rice is linked to the disease beriberi",
+      wiki: "https://en.wikipedia.org/wiki/Beriberi" },
+
+    { emoji: "⏱️", year: 1949, event: "Minute Rice goes on sale in American shops",
+      wiki: "https://en.wikipedia.org/wiki/Minute_Rice" },
+
+    { emoji: "🌾", year: 1966, event: "A new 'miracle rice' doubles harvests in Asia",
+      wiki: "https://en.wikipedia.org/wiki/IR8" },
+
+    { emoji: "🥕", year: 2000, event: "Golden rice is created to carry extra vitamin A",
+      wiki: "https://en.wikipedia.org/wiki/Golden_rice" },
+
+    { emoji: "📈", year: 2008, event: "Export bans send world rice prices soaring",
+      wiki: "https://en.wikipedia.org/wiki/2007%E2%80%932008_world_food_price_crisis" },
+
+    { emoji: "📦", year: 2020, event: "Uncle Ben's rice is renamed Ben's Original",
+      wiki: "https://en.wikipedia.org/wiki/Ben%27s_Original" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
