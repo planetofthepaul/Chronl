@@ -2354,6 +2354,52 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Ben%27s_Original" }
   ]
 },
+
+      "2026-12-17": {
+  title: "Antarctica Edition",
+  events: [
+    { emoji: "🧭", year: 1773, event: "James Cook becomes the first to cross the Antarctic Circle",
+      wiki: "https://en.wikipedia.org/wiki/Second_voyage_of_James_Cook" },
+
+    { emoji: "👀", year: 1820, event: "Explorers sight the Antarctic mainland for the first time",
+      wiki: "https://en.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen" },
+
+    { emoji: "🥈", year: 1912, event: "Scott reaches the South Pole to find Amundsen got there first",
+      wiki: "https://en.wikipedia.org/wiki/Terra_Nova_Expedition" },
+
+    { emoji: "🤝", year: 1959, event: "Twelve nations agree to keep Antarctica for peace and science",
+      wiki: "https://en.wikipedia.org/wiki/Antarctic_Treaty_System" },
+
+    { emoji: "🥶", year: 1983, event: "A Soviet base records the coldest temperature ever measured",
+      wiki: "https://en.wikipedia.org/wiki/Vostok_Station" },
+
+    { emoji: "🚢", year: 2022, event: "Shackleton's lost ship Endurance is found 3,000 metres down",
+      wiki: "https://en.wikipedia.org/wiki/Endurance_(1912_ship)" }
+  ]
+},
+
+   "2026-12-18": {
+  title: "USB Edition",
+  events: [
+    { emoji: "🔌", year: 1996, event: "Seven tech firms release the first USB standard",
+      wiki: "https://en.wikipedia.org/wiki/USB" },
+
+    { emoji: "🖥️", year: 1998, event: "Apple's iMac drops older ports and bets everything on USB",
+      wiki: "https://en.wikipedia.org/wiki/IMac_G3" },
+
+    { emoji: "💾", year: 2000, event: "The first USB flash drives go on sale, holding just 8 MB",
+      wiki: "https://en.wikipedia.org/wiki/USB_flash_drive" },
+
+    { emoji: "🦠", year: 2010, event: "A worm spread by USB stick is found sabotaging Iran's nuclear program",
+      wiki: "https://en.wikipedia.org/wiki/Stuxnet" },
+
+    { emoji: "🔄", year: 2014, event: "Engineers finalise USB-C, a plug that fits either way up",
+      wiki: "https://en.wikipedia.org/wiki/USB-C" },
+
+    { emoji: "📱", year: 2023, event: "The iPhone 15 drops Apple's own plug and switches to USB-C",
+      wiki: "https://en.wikipedia.org/wiki/IPhone_15" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
