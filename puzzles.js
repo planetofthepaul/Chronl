@@ -2400,6 +2400,57 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/IPhone_15" }
   ]
 },
+
+      "2026-12-19": {
+  title: "Casinos Edition",
+  events: [
+    { emoji: "🎭", year: 1638, event: "Venice opens Europe's first government-run gambling house",
+      wiki: "https://en.wikipedia.org/wiki/Ridotto" },
+
+    { emoji: "💸", year: 1891, event: "A British con man breaks the bank at Monte Carlo",
+      wiki: "https://en.wikipedia.org/wiki/Charles_Wells_(gambler)" },
+
+    { emoji: "🏜️", year: 1931, event: "Nevada legalises gambling to survive the Depression",
+      wiki: "https://en.wikipedia.org/wiki/Gambling_in_Nevada" },
+
+    { emoji: "🃏", year: 1962, event: "A professor's book shows how to beat blackjack by counting cards",
+      wiki: "https://en.wikipedia.org/wiki/Edward_O._Thorp" },
+
+    { emoji: "🎲", year: 1978, event: "Atlantic City opens America's first legal casino outside Nevada",
+      wiki: "https://en.wikipedia.org/wiki/Resorts_Casino_Hotel" },
+
+    { emoji: "🇲🇴", year: 2006, event: "Macau out-earns the Las Vegas Strip to become gambling's capital",
+      wiki: "https://en.wikipedia.org/wiki/Gambling_in_Macau" }
+  ]
+},
+
+   "2026-12-20": {
+  title: "Weather Edition",
+  events: [
+    { emoji: "🧪", year: 1643, event: "Torricelli invents the barometer to measure air pressure",
+      wiki: "https://en.wikipedia.org/wiki/Evangelista_Torricelli" },
+
+    { emoji: "🌬️", year: 1805, event: "A Royal Navy officer creates a 0-to-12 scale for wind",
+      wiki: "https://en.wikipedia.org/wiki/Beaufort_scale" },
+
+    { emoji: "📰", year: 1861, event: "The Times prints the first public weather forecast",
+      wiki: "https://en.wikipedia.org/wiki/Robert_FitzRoy" },
+
+    { emoji: "🛰️", year: 1960, event: "The first weather satellite sends back pictures of clouds",
+      wiki: "https://en.wikipedia.org/wiki/TIROS-1" },
+
+    { emoji: "🌪️", year: 1987, event: "A BBC weatherman says no hurricane is coming, then a huge storm hits",
+      wiki: "https://en.wikipedia.org/wiki/Michael_Fish" },
+
+    { emoji: "🤖", year: 2023, event: "An AI model beats the top traditional forecast in most tests",
+      wiki: "https://en.wikipedia.org/wiki/Google_DeepMind" }
+  ]
+},
+
+
+
+
+   
 /* ============================================================
    TEMPLATE
 
