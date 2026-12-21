@@ -2447,7 +2447,51 @@ const CHRONL_PUZZLES = {
   ]
 },
 
+   "2026-12-21": {
+  title: "Eggs Edition",
+  events: [
+    { emoji: "🐔", year: -1500, event: "Chickens are tamed near rice farms in Southeast Asia",
+      wiki: "https://en.wikipedia.org/wiki/Chicken" },
 
+    { emoji: "💎", year: 1885, event: "The tsar gives his wife the first jewelled Fabergé egg",
+      wiki: "https://en.wikipedia.org/wiki/First_Hen_(Faberg%C3%A9_egg)" },
+
+    { emoji: "📦", year: 1911, event: "A newspaperman invents the egg carton to stop breakages",
+      wiki: "https://en.wikipedia.org/wiki/Egg_carton" },
+
+    { emoji: "🦕", year: 1923, event: "Fossil hunters find a nest of dinosaur eggs in the Gobi",
+      wiki: "https://en.wikipedia.org/wiki/Roy_Chapman_Andrews" },
+
+    { emoji: "🍳", year: 1960, event: "Dr. Seuss writes a bestseller using just 50 different words",
+      wiki: "https://en.wikipedia.org/wiki/Green_Eggs_and_Ham" },
+
+    { emoji: "🥚", year: 2019, event: "A photo of an egg becomes the most-liked post on Instagram",
+      wiki: "https://en.wikipedia.org/wiki/Instagram_egg" }
+  ]
+},
+
+   "2026-12-22": {
+  title: "Onions Edition",
+  events: [
+    { emoji: "👁️", year: -1149, event: "A pharaoh is mummified with onions in his eye sockets",
+      wiki: "https://en.wikipedia.org/wiki/Ramesses_IV" },
+
+    { emoji: "🏙️", year: 1837, event: "Chicago, whose name likely means wild onion, becomes a city",
+      wiki: "https://en.wikipedia.org/wiki/Chicago" },
+
+    { emoji: "🍯", year: 1931, event: "A Georgia farmer finds his onions taste sweet, not hot",
+      wiki: "https://en.wikipedia.org/wiki/Vidalia_onion" },
+
+    { emoji: "🗞️", year: 1988, event: "Two students in Wisconsin start a joke newspaper called The Onion",
+      wiki: "https://en.wikipedia.org/wiki/The_Onion" },
+
+    { emoji: "👹", year: 2001, event: "Shrek tells Donkey that ogres are like onions",
+      wiki: "https://en.wikipedia.org/wiki/Shrek" },
+
+    { emoji: "😢", year: 2013, event: "Research on why onions make you cry wins an Ig Nobel Prize",
+      wiki: "https://en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners" }
+  ]
+},
 
 
    
