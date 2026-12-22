@@ -2493,7 +2493,51 @@ const CHRONL_PUZZLES = {
   ]
 },
 
+   "2026-12-23": {
+  title: "Retirement Edition",
+  events: [
+    { emoji: "🏛️", year: 6, event: "Augustus sets up a fund to pay pensions to retired soldiers",
+      wiki: "https://en.wikipedia.org/wiki/Aerarium_militare" },
 
+    { emoji: "🇩🇪", year: 1889, event: "Germany creates the first state old-age pension, from age 70",
+      wiki: "https://en.wikipedia.org/wiki/Otto_von_Bismarck" },
+
+    { emoji: "✉️", year: 1940, event: "A Vermont secretary gets the first monthly Social Security check",
+      wiki: "https://en.wikipedia.org/wiki/Ida_May_Fuller" },
+
+    { emoji: "⛳", year: 1960, event: "Sun City opens in Arizona as a town built for retirees",
+      wiki: "https://en.wikipedia.org/wiki/Sun_City,_Arizona" },
+
+    { emoji: "💼", year: 1978, event: "A little-noticed tax law creates the 401(k)",
+      wiki: "https://en.wikipedia.org/wiki/401(k)" },
+
+    { emoji: "🇫🇷", year: 2023, event: "France raises its pension age to 64 despite mass protests",
+      wiki: "https://en.wikipedia.org/wiki/2023_French_pension_reform_law" }
+  ]
+},
+
+   "2026-12-24": {
+  title: "Horror Films Edition",
+  events: [
+    { emoji: "👻", year: 1896, event: "Méliès makes what is seen as the first horror film",
+      wiki: "https://en.wikipedia.org/wiki/The_House_of_the_Devil_(1896_film)" },
+
+    { emoji: "🧛", year: 1922, event: "Nosferatu, an unauthorised Dracula copy, premieres in Berlin",
+      wiki: "https://en.wikipedia.org/wiki/Nosferatu" },
+
+    { emoji: "🚿", year: 1960, event: "Psycho's shower scene shocks cinema audiences",
+      wiki: "https://en.wikipedia.org/wiki/Psycho_(1960_film)" },
+
+    { emoji: "😈", year: 1974, event: "The Exorcist becomes the first horror film up for Best Picture",
+      wiki: "https://en.wikipedia.org/wiki/The_Exorcist" },
+
+    { emoji: "📹", year: 1999, event: "A tiny-budget found-footage film becomes a $248 million hit",
+      wiki: "https://en.wikipedia.org/wiki/The_Blair_Witch_Project" },
+
+    { emoji: "🏆", year: 2018, event: "Jordan Peele wins an Oscar for writing Get Out",
+      wiki: "https://en.wikipedia.org/wiki/Get_Out" }
+  ]
+},
    
 /* ============================================================
    TEMPLATE
