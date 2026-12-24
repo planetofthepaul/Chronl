@@ -2538,6 +2538,52 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Get_Out" }
   ]
 },
+
+      "2026-12-25": {
+  title: "Xmas Edition",
+  events: [
+    { emoji: "🐑", year: 1223, event: "St Francis stages the first living nativity scene in Italy",
+      wiki: "https://en.wikipedia.org/wiki/Nativity_scene" },
+
+    { emoji: "🚫", year: 1647, event: "England's Parliament bans Christmas celebrations",
+      wiki: "https://en.wikipedia.org/wiki/Puritans" },
+
+    { emoji: "🎶", year: 1818, event: "Silent Night is sung for the first time in an Austrian village",
+      wiki: "https://en.wikipedia.org/wiki/Silent_Night" },
+
+    { emoji: "💡", year: 1882, event: "An Edison executive puts the first electric lights on a Christmas tree",
+      wiki: "https://en.wikipedia.org/wiki/Christmas_lights" },
+
+    { emoji: "📞", year: 1955, event: "A misprinted phone number starts the military tracking Santa",
+      wiki: "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa" },
+
+    { emoji: "🧝", year: 2005, event: "The Elf on the Shelf is published by a Georgia mother and daughter",
+      wiki: "https://en.wikipedia.org/wiki/The_Elf_on_the_Shelf" }
+  ]
+},
+
+   "2026-12-26": {
+  title: "Sudan Edition",
+  events: [
+    { emoji: "👑", year: -744, event: "Kings from Kush, in today's Sudan, begin ruling Egypt as pharaohs",
+      wiki: "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt" },
+
+    { emoji: "⚔️", year: 1885, event: "Mahdist fighters capture Khartoum and kill General Gordon",
+      wiki: "https://en.wikipedia.org/wiki/Siege_of_Khartoum" },
+
+    { emoji: "🐎", year: 1898, event: "A young Winston Churchill rides in a cavalry charge at Omdurman",
+      wiki: "https://en.wikipedia.org/wiki/Battle_of_Omdurman" },
+
+    { emoji: "🇸🇩", year: 1956, event: "Sudan becomes independent from Britain and Egypt",
+      wiki: "https://en.wikipedia.org/wiki/Sudan" },
+
+    { emoji: "🇸🇸", year: 2011, event: "South Sudan splits off to become the world's newest country",
+      wiki: "https://en.wikipedia.org/wiki/South_Sudan" },
+
+    { emoji: "✊", year: 2019, event: "Months of protests end Omar al-Bashir's 30-year rule",
+      wiki: "https://en.wikipedia.org/wiki/Sudanese_revolution" }
+  ]
+},
    
 /* ============================================================
    TEMPLATE
