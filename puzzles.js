@@ -2584,6 +2584,52 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Sudanese_revolution" }
   ]
 },
+
+      "2026-12-27": {
+  title: "Cleaning Edition",
+  events: [
+    { emoji: "🧼", year: -2800, event: "Babylonians boil fats with ashes to make an early soap",
+      wiki: "https://en.wikipedia.org/wiki/Soap" },
+
+    { emoji: "🍽️", year: 1886, event: "A woman tired of chipped china patents a dishwasher",
+      wiki: "https://en.wikipedia.org/wiki/Josephine_Cochrane" },
+
+    { emoji: "🐴", year: 1901, event: "A horse-drawn vacuum cleaner nicknamed Puffing Billy is patented",
+      wiki: "https://en.wikipedia.org/wiki/Hubert_Cecil_Booth" },
+
+    { emoji: "🧺", year: 1946, event: "Tide reaches shops as the first heavy-duty synthetic detergent",
+      wiki: "https://en.wikipedia.org/wiki/Tide_(brand)" },
+
+    { emoji: "🌀", year: 1993, event: "Dyson's bagless vacuum goes on sale after 5,127 prototypes",
+      wiki: "https://en.wikipedia.org/wiki/Dyson_(company)" },
+
+    { emoji: "✨", year: 2019, event: "Marie Kondo's tidying show sparks a decluttering craze on Netflix",
+      wiki: "https://en.wikipedia.org/wiki/Tidying_Up_with_Marie_Kondo" }
+  ]
+},
+
+      "2026-12-28": {
+  title: "Drake Edition",
+  events: [
+    { emoji: "📺", year: 2001, event: "Aubrey Graham joins Degrassi as basketball star Jimmy Brooks",
+      wiki: "https://en.wikipedia.org/wiki/Degrassi:_The_Next_Generation" },
+
+    { emoji: "🤝", year: 2009, event: "'Best I Ever Had' blows up and Drake signs with Lil Wayne's label",
+      wiki: "https://en.wikipedia.org/wiki/Best_I_Ever_Had" },
+
+    { emoji: "🕺", year: 2015, event: "Drake's dance moves in the Hotline Bling video become a meme",
+      wiki: "https://en.wikipedia.org/wiki/Hotline_Bling" },
+
+    { emoji: "💵", year: 2018, event: "Drake gives away a music video's nearly $1 million budget in Miami",
+      wiki: "https://en.wikipedia.org/wiki/God%27s_Plan_(song)" },
+
+    { emoji: "🔟", year: 2021, event: "Drake holds nine of the top 10 spots on the US singles chart",
+      wiki: "https://en.wikipedia.org/wiki/Certified_Lover_Boy" },
+
+    { emoji: "🥊", year: 2024, event: "Drake's feud with Kendrick Lamar explodes in a string of diss tracks",
+      wiki: "https://en.wikipedia.org/wiki/Drake%E2%80%93Kendrick_Lamar_feud" }
+  ]
+},
    
 /* ============================================================
    TEMPLATE
