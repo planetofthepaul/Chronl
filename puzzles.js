@@ -2630,6 +2630,52 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Drake%E2%80%93Kendrick_Lamar_feud" }
   ]
 },
+
+      "2026-12-29": {
+  title: "Board Games Edition",
+  events: [
+    { emoji: "🎲", year: -2600, event: "Boards for the Royal Game of Ur are buried in Sumerian tombs",
+      wiki: "https://en.wikipedia.org/wiki/Royal_Game_of_Ur" },
+
+    { emoji: "🏠", year: 1904, event: "A woman patents the game that will become Monopoly",
+      wiki: "https://en.wikipedia.org/wiki/Lizzie_Magie" },
+
+    { emoji: "🔤", year: 1948, event: "An out-of-work architect's word game is renamed Scrabble",
+      wiki: "https://en.wikipedia.org/wiki/Scrabble" },
+
+    { emoji: "♟️", year: 1972, event: "Bobby Fischer beats the Soviet champion in a Cold War chess match",
+      wiki: "https://en.wikipedia.org/wiki/World_Chess_Championship_1972" },
+
+    { emoji: "🐑", year: 1995, event: "The Settlers of Catan is released in Germany",
+      wiki: "https://en.wikipedia.org/wiki/Catan" },
+
+    { emoji: "🤖", year: 2016, event: "Google's AlphaGo beats a world champion at the game of Go",
+      wiki: "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol" }
+  ]
+},
+
+   "2026-12-30": {
+  title: "Civil Wars Edition",
+  events: [
+    { emoji: "🏛️", year: -49, event: "Julius Caesar crosses the Rubicon, starting a Roman civil war",
+      wiki: "https://en.wikipedia.org/wiki/Crossing_the_Rubicon" },
+
+    { emoji: "🌹", year: 1455, event: "The Wars of the Roses begin with a battle at St Albans",
+      wiki: "https://en.wikipedia.org/wiki/Wars_of_the_Roses" },
+
+    { emoji: "👑", year: 1642, event: "Charles I raises his standard, starting the English Civil War",
+      wiki: "https://en.wikipedia.org/wiki/English_Civil_War" },
+
+    { emoji: "💥", year: 1861, event: "Confederate guns fire on Fort Sumter",
+      wiki: "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter" },
+
+    { emoji: "🇪🇸", year: 1936, event: "Army officers launch a coup, starting the Spanish Civil War",
+      wiki: "https://en.wikipedia.org/wiki/Spanish_Civil_War" },
+
+    { emoji: "🇨🇳", year: 1949, event: "Mao declares the People's Republic after winning China's civil war",
+      wiki: "https://en.wikipedia.org/wiki/Chinese_Civil_War" }
+  ]
+},
    
 /* ============================================================
    TEMPLATE
