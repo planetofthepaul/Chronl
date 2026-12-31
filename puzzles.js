@@ -2676,7 +2676,51 @@ const CHRONL_PUZZLES = {
       wiki: "https://en.wikipedia.org/wiki/Chinese_Civil_War" }
   ]
 },
-   
+      "2026-12-31": {
+  title: "Data Privacy Edition",
+  events: [
+    { emoji: "⚖️", year: 1890, event: "Two lawyers argue for a legal 'right to privacy' in a famous essay",
+      wiki: "https://en.wikipedia.org/wiki/The_Right_to_Privacy_(article)" },
+
+    { emoji: "🇩🇪", year: 1970, event: "A German state passes the world's first data protection law",
+      wiki: "https://en.wikipedia.org/wiki/Bundesdatenschutzgesetz" },
+
+    { emoji: "🍪", year: 1994, event: "A Netscape engineer invents the web cookie",
+      wiki: "https://en.wikipedia.org/wiki/HTTP_cookie" },
+
+    { emoji: "🔍", year: 2006, event: "AOL publishes the search histories of 650,000 users",
+      wiki: "https://en.wikipedia.org/wiki/AOL_search_log_release" },
+
+    { emoji: "🕵️", year: 2013, event: "Edward Snowden leaks files revealing NSA mass surveillance",
+      wiki: "https://en.wikipedia.org/wiki/Edward_Snowden" },
+
+    { emoji: "📘", year: 2018, event: "Cambridge Analytica is found to have harvested Facebook users' data",
+      wiki: "https://en.wikipedia.org/wiki/Facebook%E2%80%93Cambridge_Analytica_data_scandal" }
+  ]
+},
+
+   "2027-01-01": {
+  title: "Limp Bizkit Edition",
+  events: [
+    { emoji: "🎤", year: 1994, event: "Fred Durst forms Limp Bizkit in Jacksonville, Florida",
+      wiki: "https://en.wikipedia.org/wiki/Limp_Bizkit" },
+
+    { emoji: "🎸", year: 1997, event: "Their debut album features a heavy cover of George Michael's 'Faith'",
+      wiki: "https://en.wikipedia.org/wiki/Three_Dollar_Bill,_Y%27all" },
+
+    { emoji: "📻", year: 1998, event: "Their label pays a radio station $5,000 to play 'Counterfeit' 50 times",
+      wiki: "https://en.wikipedia.org/wiki/Counterfeit_(song)" },
+
+    { emoji: "⭐", year: 2000, event: "Chocolate Starfish sells over a million copies in its first week",
+      wiki: "https://en.wikipedia.org/wiki/Chocolate_Starfish_and_the_Hot_Dog_Flavored_Water" },
+
+    { emoji: "🤝", year: 2009, event: "The original lineup, including Wes Borland, reunites",
+      wiki: "https://en.wikipedia.org/wiki/Wes_Borland" },
+
+    { emoji: "👨", year: 2021, event: "Fred Durst's grey-haired 'dad vibes' look goes viral at Lollapalooza",
+      wiki: "https://en.wikipedia.org/wiki/Still_Sucks" }
+  ]
+},
 /* ============================================================
    TEMPLATE
 
